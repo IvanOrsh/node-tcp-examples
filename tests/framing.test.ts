@@ -41,4 +41,9 @@ describe("length-prefixed frames", () => {
     decode(Buffer.concat([encodeFrame("x"), encodeFrame("y"), encodeFrame("z")]));
     expect(received).toEqual(["x", "y", "z"]);
   });
+
+  it("rejects frames that announce an oversized body", () => {
+    const decode = createFrameDecoder(() => {}, 16);
+    expect(() => decode(encodeFrame("a".repeat(100)))).toThrow(FrameTooLargeError);
+  });
 });
