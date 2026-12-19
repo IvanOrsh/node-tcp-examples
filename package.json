@@ -30,6 +30,7 @@
     "framed:client": "vpx src/examples/04-framed-client.ts",
     "file:server": "vpx src/examples/05-file-server.ts",
     "chat:server": "vpx src/examples/06-chat-server.ts",
+    "async:client": "vpx src/examples/07-async-clients.ts",
     "build": "vp pack",
     "dev": "vp pack --watch",
     "test": "vp test",
