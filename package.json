@@ -28,6 +28,7 @@
     "echo:client": "vpx src/examples/02-echo-client.ts",
     "framed:server": "vpx src/examples/03-framed-server.ts",
     "framed:client": "vpx src/examples/04-framed-client.ts",
+    "file:server": "vpx src/examples/05-file-server.ts",
     "build": "vp pack",
     "dev": "vp pack --watch",
     "test": "vp test",
