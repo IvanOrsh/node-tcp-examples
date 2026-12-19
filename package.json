@@ -25,6 +25,7 @@
   },
   "scripts": {
     "echo:server": "vpx src/examples/01-echo-server.ts",
+    "echo:client": "vpx src/examples/02-echo-client.ts",
     "build": "vp pack",
     "dev": "vp pack --watch",
     "test": "vp test",
